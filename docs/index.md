@@ -4264,39 +4264,39 @@ A list of all champions and their patron availability.
         <input type="checkbox" disabled checked><label class="cblabel">Until 2029-11-03</label>
     </span>
     <span class="patronRosterItem patronRosterBorderRight" data-sort="126,67,100,0,0,341,0,333">&nbsp;</span>
-    <span class="patronRosterItem patronRosterBorderLeft" data-sort="127,123,72,339,341,0,0,216">&nbsp;</span>
-    <span class="patronRosterItem patronRosterRight" data-sort="127,123,72,339,341,0,0,216">
+    <span class="patronRosterItem patronRosterBorderLeft" data-sort="127,123,72,339,341,0,0,0">&nbsp;</span>
+    <span class="patronRosterItem patronRosterRight" data-sort="127,123,72,339,341,0,0,0">
         141
     </span>
-    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,216">&nbsp;</span>
-    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,216">
+    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,0">&nbsp;</span>
+    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,0">
         Shadowheart
     </span>
-    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,216">&nbsp;</span>
-    <span class="patronRosterItem patronRosterRight" data-sort="127,123,72,339,341,0,0,216">
+    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,0">&nbsp;</span>
+    <span class="patronRosterItem patronRosterRight" data-sort="127,123,72,339,341,0,0,0">
         6
     </span>
-    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,216">&nbsp;</span>
-    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,216">
+    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,0">&nbsp;</span>
+    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,0">
         <input type="checkbox" disabled checked><label class="cblabel">w/ Feats</label>
     </span>
-    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,216">&nbsp;</span>
-    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,216">
+    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,0">&nbsp;</span>
+    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,0">
         <input type="checkbox" disabled checked>
     </span>
-    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,216">&nbsp;</span>
-    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,216">
+    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,0">&nbsp;</span>
+    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,0">
         <input type="checkbox" disabled>
     </span>
-    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,216">&nbsp;</span>
-    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,216">
+    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,0">&nbsp;</span>
+    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,0">
         <input type="checkbox" disabled>
     </span>
-    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,216">&nbsp;</span>
-    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,216">
-        <input type="checkbox" disabled checked><label class="cblabel">Until 2026-11-28</label>
+    <span class="patronRosterItem" data-sort="127,123,72,339,341,0,0,0">&nbsp;</span>
+    <span class="patronRosterItem patronRosterLeft" data-sort="127,123,72,339,341,0,0,0">
+        <input type="checkbox" disabled>
     </span>
-    <span class="patronRosterItem patronRosterBorderRight" data-sort="127,123,72,339,341,0,0,216">&nbsp;</span>
+    <span class="patronRosterItem patronRosterBorderRight" data-sort="127,123,72,339,341,0,0,0">&nbsp;</span>
     <span class="patronRosterItem patronRosterBorderLeft" data-sort="128,163,155,341,341,341,339,218">&nbsp;</span>
     <span class="patronRosterItem patronRosterRight" data-sort="128,163,155,341,341,341,339,218">
         142
